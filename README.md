@@ -1,16 +1,14 @@
-# Hi there! 👋 I'm Md Sourav Oyaj 
+# Hi there! I'm Md Sourav Oyaj 
 
 I am a university student studying AI and machine learning. I like building projects and using data to solve real-world problems.
 
-🎯 **My Goal:** I am working hard every day to become an **AI/ML Engineer**. 
+**My Goal:** I am working hard every day to become an **AI/ML Engineer**. 
 
-### 🧠 What I'm currently focused on
+### What I'm currently focused on
 Right now, my studies and projects are heavily centered around:
-- **Artificial Intelligence** 🤖
-- **Machine Learning** 📈
-- **Deep Learning** 🧠
-
-Whenever I'm not in lectures or labs, you'll probably find me tweaking machine learning models, cleaning datasets, or reading up on the latest AI trends!
+- **Artificial Intelligence** 
+- **Machine Learning** 
+- **Deep Learning** 
 
 ---
 
