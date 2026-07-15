@@ -17,10 +17,10 @@ Right now, my studies and projects are heavily centered around:
 
 <div align="center">
   <!-- Transparent Overall Stats -->
-  <img src="https://github-readme-stats.vercel.app/api?username=mr-captrox&show_icons=true&bg_color=00000000&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=mr-captrox&show_icons=true&bg_color=00000000&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" width="48%" />
   
   <!-- Transparent Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-captrox&layout=compact&bg_color=00000000&hide_border=true&title_color=58A6FF&text_color=C9D1D9" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mr-captrox&layout=compact&bg_color=00000000&hide_border=true&title_color=58A6FF&text_color=C9D1D9" width="48%" />
 </div>
 
 <div align="center">
@@ -35,7 +35,7 @@ Right now, my studies and projects are heavily centered around:
 <div align="center">
   <a href="https://github.com/mr-captrox/student-stress-prediction">
     <!-- Transparent Repo Card -->
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mr-captrox&repo=student-stress-prediction&bg_color=00000000&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" width="100%" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=mr-captrox&repo=student-stress-prediction&bg_color=00000000&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" width="100%" />
   </a>
 </div>
 
